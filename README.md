@@ -1,4 +1,4 @@
-# Laurence Lord – Creative developer
+# Laurence Lord – Creative Developer
 
 Solving complex issues through simple steps:
 
