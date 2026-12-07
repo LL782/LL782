@@ -8,4 +8,5 @@ Gather feedback often
 Craft satisfying art
 ```
 
-![image](https://github.com/user-attachments/assets/a5f74212-40cf-4a14-8a5b-af74f2bd1677)
+<img width="1692" height="780" alt="" src="https://github.com/user-attachments/assets/0772c215-e670-4e00-8180-4c7d871e979d" />
+
